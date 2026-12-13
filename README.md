@@ -34,15 +34,21 @@
 
 # Profil
 
-Diplômé d’un **Master Ingénierie des Risques Économiques et Financiers, parcours Finance Quantitative & Actuariat**, et d’une **Licence en Ingénierie Mathématique**, je développe des projets à l’intersection de la **Data Analysis**, de la **Business Intelligence**, du **Data Engineering** et de la **modélisation quantitative**.
+Diplômé d’un **Master Ingénierie des Risques Économiques et Financiers, parcours Finance Quantitative & Actuariat**, et d’une **Licence en Ingénierie Mathématique** à l’Université de Bordeaux, je développe des projets à l’intersection de la **Data Analysis**, de la **Business Intelligence**, du **Data Engineering**, de la **Finance Quantitative** et de l’**Actuariat**.
 
-Mon approche consiste à partir d’un besoin ou de données brutes, puis à construire une chaîne d’analyse cohérente :
+Passionné par les mathématiques appliquées, les statistiques et la programmation, j’aime partir d’une problématique concrète, explorer les données, construire des modèles et transformer mes analyses en informations fiables, compréhensibles et utiles à la décision.
 
-**Comprendre le besoin → structurer les données → contrôler leur qualité → analyser → modéliser → visualiser → expliquer**
+Ma démarche s’articule autour d’une chaîne d’analyse complète :
 
-Lors de mon expérience de **Data Analyst chez Orange Pro PME**, j’ai travaillé sur les données de plus de **17 000 entreprises** et développé des traitements automatisés destinés à fiabiliser, analyser et restituer l’information aux équipes métier.
+**Comprendre le besoin → Collecter → Structurer → Fiabiliser → Analyser → Modéliser → Visualiser → Expliquer**
 
-Je m’intéresse particulièrement aux environnements dans lesquels la donnée contribue directement à la **prise de décision**, au **pilotage de la performance** et à la **gestion des risques**.
+Lors de mon expérience de **Data Analyst chez Orange Pro PME**, j’ai mené en autonomie un projet de veille économique portant sur plus de **17 000 entreprises**. J’ai développé des traitements automatisés, fiabilisé des données multisources et conçu des outils d’aide à la décision destinés aux équipes métier.
+
+En parallèle, mes projets académiques et personnels m’ont permis d’approfondir la **modélisation actuarielle**, le scoring du risque de crédit, la mesure des risques financiers, l’économétrie, le Machine Learning et la conception de systèmes décisionnels.
+
+Curieux, rigoureux et enthousiaste, je souhaite évoluer dans des environnements où les données et les modèles quantitatifs contribuent directement à la **prise de décision**, au **pilotage de la performance**, à la **tarification** et à la **gestion des risques**.
+
+🌐 **Découvrez mon parcours, mes compétences et l’ensemble de mes réalisations sur mon [portfolio professionnel](https://benjaminblt.github.io/).**
 
 ---
 
