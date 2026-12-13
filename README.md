@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/banner-benjamin-blt.png" alt="Benjamin Baillet - Data Analyst" width="100%">
-</p>
-
 <h1 align="center">Benjamin Baillet</h1>
 
 <p align="center">
