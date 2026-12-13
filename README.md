@@ -338,6 +338,4 @@ Bordeaux, France
 
 <br>
 
-**Data is useful when it becomes understandable, reliable and actionable.**
-
 </div>
