@@ -12,7 +12,11 @@
   Transformer des données complexes en informations fiables, lisibles et utiles à la décision.
 </p>
 
+
 <p align="center">
+  <a href="https://benjaminblt.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-426E58?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
+  </a>
   <a href="https://www.linkedin.com/in/benjamin-baillet/">
     <img src="assets/linkedin-badge.svg" alt="LinkedIn">
   </a>
