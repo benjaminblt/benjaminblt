@@ -336,6 +336,4 @@ Bordeaux, France
 [LinkedIn](https://www.linkedin.com/in/benjamin-baillet/)  
 [benjaminbaillet@icloud.com](mailto:benjaminbaillet@icloud.com)
 
-<br>
-
 </div>
