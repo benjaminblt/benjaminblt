@@ -1,30 +1,31 @@
 <h1 align="center">Benjamin Baillet</h1>
 
 <p align="center">
-  <strong>Data Analyst | Business Intelligence | Finance Quantitative</strong>
+  <strong>Data Analyst · Business Intelligence · Data Engineering</strong>
+  <br>
+  <em>Finance quantitative &amp; Actuariat</em>
 </p>
 
 <p align="center">
-  Transformer des données complexes en informations fiables, lisibles et utiles à la décision.
+  Bordeaux, France
 </p>
-
 
 <p align="center">
   <a href="https://benjaminblt.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-426E58?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
+    <img src="https://img.shields.io/badge/Portfolio-193D31?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
   </a>
   <a href="https://www.linkedin.com/in/benjamin-baillet/">
-    <img src="assets/linkedin-badge.svg" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-426B55?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:benjaminbaillet@icloud.com">
-    <img src="https://img.shields.io/badge/Email-3693F3?style=for-the-badge&logo=icloud&logoColor=white" alt="Email">
+    <img src="https://img.shields.io/badge/Contact-8B7956?style=for-the-badge&logo=icloud&logoColor=white" alt="Contact">
   </a>
 </p>
 
 <p align="center">
   <a href="#profil">Profil</a> ·
   <a href="#expertise">Expertise</a> ·
-  <a href="#projets-sélectionnés">Projets</a> ·
+  <a href="#projets">Projets</a> ·
   <a href="#expérience">Expérience</a> ·
   <a href="#formation">Formation</a> ·
   <a href="#contact">Contact</a>
@@ -32,81 +33,92 @@
 
 ---
 
-# Profil
+## Profil
 
-Diplômé d’un **Master Ingénierie des Risques Économiques et Financiers, parcours Finance Quantitative & Actuariat**, et d’une **Licence en Ingénierie Mathématique** à l’Université de Bordeaux, je développe des projets à l’intersection de la **Data Analysis**, de la **Business Intelligence**, du **Data Engineering**, de la **Finance Quantitative** et de l’**Actuariat**.
+Diplômé du **Master Ingénierie des Risques Économiques et Financiers (IREF), parcours Finance Quantitative & Actuariat**, et d'une **Licence en Ingénierie Mathématique** de l'Université de Bordeaux, je développe des projets en analyse de données, Business Intelligence, Data Engineering et modélisation quantitative.
 
-Passionné par les mathématiques appliquées, les statistiques et la programmation, j’aime partir d’une problématique concrète, explorer les données, construire des modèles et transformer mes analyses en informations fiables, compréhensibles et utiles à la décision.
+Ce qui me passionne dans la data, c’est de pouvoir partir d’une question très concrète et mobiliser les mathématiques, les statistiques et la programmation pour y apporter une réponse.
 
-Ma démarche s’articule autour d’une chaîne d’analyse complète :
+Chez **Orange Pro PME**, par exemple, comment identifier rapidement les entreprises clientes faisant l'objet d'une liquidation judiciaire ? Cette problématique m'a amené à concevoir en autonomie un système de veille économique automatisé, depuis la collecte des annonces légales jusqu'à la transmission d'alertes aux équipes commerciales.
 
-**Comprendre le besoin → Collecter → Structurer → Fiabiliser → Analyser → Modéliser → Visualiser → Expliquer**
+J'apprécie particulièrement les projets qui me permettent de comprendre un besoin métier, de travailler sur la qualité des données, de comparer différentes approches et de présenter des résultats accessibles à ceux qui les utiliseront.
 
-Lors de mon expérience de **Data Analyst chez Orange Pro PME**, j’ai mené en autonomie un projet de veille économique portant sur plus de **17 000 entreprises**. J’ai développé des traitements automatisés, fiabilisé des données multisources et conçu des outils d’aide à la décision destinés aux équipes métier.
+Ma formation en finance quantitative et en actuariat nourrit également mon intérêt pour la **modélisation des risques, la tarification, l'assurance et les problématiques financières**.
 
-En parallèle, mes projets académiques et personnels m’ont permis d’approfondir la **modélisation actuarielle**, le scoring du risque de crédit, la mesure des risques financiers, l’économétrie, le Machine Learning et la conception de systèmes décisionnels.
-
-Curieux, rigoureux et enthousiaste, je souhaite évoluer dans des environnements où les données et les modèles quantitatifs contribuent directement à la **prise de décision**, au **pilotage de la performance**, à la **tarification** et à la **gestion des risques**.
-
-🌐 **Découvrez mon parcours, mes compétences et l’ensemble de mes réalisations sur mon [portfolio professionnel](https://benjaminblt.github.io/).**
-
----
-
-# Ma façon de travailler
-
-| | |
-|---|---|
-| **Rigueur analytique** | Vérifier, nettoyer et contrôler les données avant toute interprétation. |
-| **Esprit d’analyse** | Transformer une problématique métier en indicateurs, analyses ou modèles exploitables. |
-| **Autonomie** | Concevoir un projet complet, de la donnée brute jusqu’à la restitution finale. |
-| **Curiosité technique** | Explorer de nouveaux outils et comparer plusieurs approches avant de retenir une solution. |
-| **Pédagogie** | Présenter clairement des résultats techniques à des interlocuteurs non spécialistes. |
-| **Adaptabilité** | Travailler dans des environnements, équipes et contextes très différents. |
+<p align="center">
+  <a href="https://benjaminblt.github.io/">
+    <img src="https://img.shields.io/badge/DÉCOUVRIR_MON_PORTFOLIO-193D31?style=for-the-badge&logoColor=white" alt="Découvrir mon portfolio">
+  </a>
+</p>
 
 ---
 
-# Quelques repères
+## Quelques repères
 
-| 17 000+ entreprises | 252 131 clients | 45 mesures DAX | 99 actifs | TOEIC 830/990 |
-|:---:|:---:|:---:|:---:|:---:|
-| Analysées chez Orange | Projet scoring crédit | Projet Banque 360 | Data Challenge | Avant immersion internationale |
-
----
-
-# Expertise
-
-## Data Analysis & Machine Learning
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-
-Analyse exploratoire, préparation des données, classification, clustering, séries temporelles, scoring, économétrie et modélisation quantitative.
-
-## Business Intelligence
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Qlik](https://img.shields.io/badge/QlikView-009848?style=flat-square)
-![SharePoint](https://img.shields.io/badge/SharePoint-038387?style=flat-square&logo=microsoftsharepoint&logoColor=white)
-
-Conception de tableaux de bord, indicateurs de pilotage, mesures DAX, analyse métier, restitution et data visualisation.
-
-## Data Engineering & bases de données
-
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-Architecture RAW / STAGING / MART, nettoyage, transformations, contrôles qualité, modélisation dimensionnelle, contraintes, index et documentation.
+| Chiffres | Réalisations |
+|:---|:---|
+| **17 000+** | Annonces légales traitées chez Orange |
+| **129** | Entreprises clientes en liquidation identifiées |
+| **252 131** | Profils clients étudiés dans le cadre du scoring crédit |
+| **45+** | Mesures DAX développées pour Banque 360 |
+| **99** | Actifs immobiliers étudiés dans le cadre du Data Challenge |
+| **10** | Cartographies interactives réalisées chez Orange |
 
 ---
 
-# Projets sélectionnés
+## Expertise
 
-## Banque 360 - SQL Server & Power BI
+### Analyse de données & Machine Learning
+
+![Python](https://img.shields.io/badge/Python-193D31?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-315B47?style=flat-square&logo=r&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-426B55?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-527860?style=flat-square&logo=scikitlearn&logoColor=white)
+![C++](https://img.shields.io/badge/C++-657C60?style=flat-square&logo=cplusplus&logoColor=white)
+
+Analyse exploratoire, préparation des données, sélection de variables, classification, clustering, scoring, économétrie et séries temporelles.
+
+### Business Intelligence & Data Visualisation
+
+![Power BI](https://img.shields.io/badge/Power_BI-193D31?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-315B47?style=flat-square)
+![DAX](https://img.shields.io/badge/DAX-426B55?style=flat-square)
+![Power Query](https://img.shields.io/badge/Power_Query-527860?style=flat-square)
+![QlikView](https://img.shields.io/badge/QlikView-657C60?style=flat-square)
+![SharePoint](https://img.shields.io/badge/SharePoint-8B7956?style=flat-square)
+
+Conception de tableaux de bord, définition d'indicateurs de performance, automatisation du reporting, cartographie et restitution des résultats aux équipes métier.
+
+### Data Engineering & Bases de données
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-193D31?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-315B47?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-426B55?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-527860?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-657C60?style=flat-square&logo=github&logoColor=white)
+
+Collecte automatisée, transformation des données, architecture RAW / STAGING / MART, contrôles qualité, modélisation dimensionnelle, contraintes, index et documentation.
+
+### Finance quantitative & Actuariat
+
+![Actuariat](https://img.shields.io/badge/Actuariat-193D31?style=flat-square)
+![Econométrie](https://img.shields.io/badge/Économétrie-315B47?style=flat-square)
+![Monte Carlo](https://img.shields.io/badge/Monte--Carlo-426B55?style=flat-square)
+![VaR](https://img.shields.io/badge/VaR-527860?style=flat-square)
+![Backtesting](https://img.shields.io/badge/Backtesting-657C60?style=flat-square)
+![Solvabilité II](https://img.shields.io/badge/Solvabilité_II-8B7956?style=flat-square)
+
+Modélisation de la fréquence et du coût des sinistres, tarification, simulations stochastiques, mesure des risques, volatilité financière et validation de modèles.
+
+---
+
+## Projets
+
+Une sélection de mes réalisations personnelles et universitaires. Chaque dépôt rassemble les travaux, les méthodes employées et les résultats obtenus.
+
+### 01 · Banque 360
+
+**Système décisionnel bancaire · Projet personnel**
 
 <p align="center">
   <a href="https://github.com/benjaminblt/Banque360_SQL_PowerBI">
@@ -114,32 +126,28 @@ Architecture RAW / STAGING / MART, nettoyage, transformations, contrôles qualit
   </a>
 </p>
 
-> Concevoir une chaîne décisionnelle bancaire complète, depuis les données brutes jusqu’au reporting Power BI.
+Comment permettre à une direction bancaire de suivre l'activité de son réseau, puis d'examiner en détail la situation d'une agence ou d'un portefeuille de clients ?
 
-**SQL Server · Power BI · DAX · Docker · Data Quality · Modélisation en étoile**
-
-Projet personnel construit intégralement en autonomie à partir de **7 jeux de données fictifs et réalistes**.
+J'ai conçu intégralement ce projet en autonomie à partir de **sept jeux de données fictifs**, depuis leur intégration dans SQL Server jusqu'à la création de tableaux de bord interactifs dans Power BI.
 
 `RAW → STAGING → MART → REPORTING → POWER BI`
 
-Le projet comprend notamment :
+- Nettoyage, normalisation et contrôles de cohérence.
+- Construction des dimensions et des tables de faits.
+- Modélisation en étoile, contraintes et index SQL.
+- Création de vues analytiques et de plus de **45 mesures DAX**.
+- Cinq pages principales consacrées aux clients, transactions, crédits, risques et agences.
+- Page de contrôle et fiche détaillée par agence.
 
-- import et structuration des données
-- nettoyage et normalisation
-- contrôles de qualité
-- construction des dimensions et tables de faits
-- modélisation en étoile
-- contraintes et index SQL
-- vues de reporting
-- environ **45 mesures DAX**
-- tableaux de bord consacrés aux clients, transactions, crédits, risques et agences
-- documentation complète de l’architecture
+**SQL Server · Power BI · DAX · Power Query · Docker**
 
-**[Explorer Banque 360](https://github.com/benjaminblt/Banque360_SQL_PowerBI)**
+[Explorer le projet Banque 360 →](https://github.com/benjaminblt/Banque360_SQL_PowerBI)
 
 ---
 
-## Scoring du risque de crédit
+### 02 · Scoring du risque de crédit
+
+**Machine Learning · Risque bancaire**
 
 <p align="center">
   <a href="https://github.com/benjaminblt/Prediction_Risque_Credit">
@@ -147,19 +155,21 @@ Le projet comprend notamment :
   </a>
 </p>
 
-> Étudier le risque de crédit à partir de données clients et comparer plusieurs approches de Machine Learning.
+À partir de **252 131 profils clients**, j'ai étudié les caractéristiques associées au défaut de paiement et comparé plusieurs modèles de classification.
 
-**Python · Pandas · Scikit-learn · Machine Learning · Scoring**
+Une partie importante du travail a porté sur la préparation des variables et la construction d'une grille de score permettant de mieux comprendre le poids des différents critères.
 
-Analyse de **252 131 clients**, préparation des données, construction d’une grille de score et comparaison de modèles de classification interprétables.
+Parmi les modèles étudiés, **XGBoost obtient la meilleure AUC, à 0,7088**.
 
-Le projet met l’accent sur la préparation des variables, l’évaluation des modèles et l’interprétation des résultats dans un contexte de risque bancaire.
+**Python · Pandas · Scikit-learn · XGBoost · ROC/AUC**
 
-**[Explorer le projet](https://github.com/benjaminblt/Prediction_Risque_Credit)**
+[Explorer le projet →](https://github.com/benjaminblt/Prediction_Risque_Credit)
 
 ---
 
-## Data Challenge - Caisse des Dépôts
+### 03 · Finance et risques climatiques
+
+**Data Challenge · Caisse des Dépôts**
 
 <p align="center">
   <a href="https://github.com/benjaminblt/Data_Challenge_Caisse_des_Depots">
@@ -167,19 +177,28 @@ Le projet met l’accent sur la préparation des variables, l’évaluation des 
   </a>
 </p>
 
-> Mesurer et cartographier l’exposition d’un portefeuille immobilier aux risques climatiques.
+Quels actifs immobiliers sont les plus exposés aux conséquences du changement climatique ?
 
-**Python · QGIS · K-Means · Cartographie · Risques climatiques**
+Dans le cadre de ce challenge, j'ai étudié un portefeuille de **99 actifs immobiliers** exposés à quatre aléas climatiques.
 
-Analyse de quatre risques climatiques, construction d’indicateurs territoriaux, segmentation par K-Means, cartographie et agrégation pondérée des risques sur un portefeuille de **99 actifs**.
+- Inondations.
+- Sécheresse.
+- Feux de forêt.
+- Vagues de chaleur.
 
-Le projet combine analyse quantitative et approche géographique afin de produire une lecture synthétique de l’exposition du portefeuille.
+Le croisement des données géographiques, climatiques et financières a permis de construire des indicateurs territoriaux et de représenter les différentes formes de vulnérabilité du portefeuille.
 
-**[Explorer le projet](https://github.com/benjaminblt/Data_Challenge_Caisse_des_Depots)**
+Les inondations constituent le risque moyen dominant de l'étude, tandis que les feux de forêt présentent une exposition davantage localisée.
+
+**Python · GeoPandas · QGIS · K-Means · Cartographie**
+
+[Explorer le projet →](https://github.com/benjaminblt/Data_Challenge_Caisse_des_Depots)
 
 ---
 
-## Risque de marché - VaR, GARCH & Backtesting
+### 04 · Risque de marché et volatilité financière
+
+**Schneider Electric · Value at Risk & Backtesting**
 
 <p align="center">
   <a href="https://github.com/benjaminblt/Rendements_et_Value_At_Risk">
@@ -187,19 +206,21 @@ Le projet combine analyse quantitative et approche géographique afin de produir
   </a>
 </p>
 
-> Modéliser la volatilité financière et mesurer le risque de marché à l’aide d’approches économétriques.
+À partir des rendements de l'action Schneider Electric, j'ai étudié la dynamique de la volatilité financière et comparé quatre méthodes d'estimation de la Value at Risk.
 
-**Séries temporelles · Économétrie · GARCH · Value at Risk · Backtesting**
+Le backtesting permet ensuite de confronter les pertes réellement observées aux prévisions des modèles.
 
-Analyse des rendements financiers, étude de la volatilité, estimation de la Value at Risk et évaluation des modèles à travers des procédures de backtesting.
+La VaR paramétrique issue du modèle ARMA-APARCH présente **62 dépassements observés pour 62,5 attendus**.
 
-Ce projet mobilise des outils directement issus de ma formation en **finance quantitative et gestion des risques**.
+**R · Économétrie · ARMA-APARCH · VaR · Kupiec · Christoffersen**
 
-**[Explorer le projet](https://github.com/benjaminblt/Rendements_et_Value_At_Risk)**
+[Explorer le projet →](https://github.com/benjaminblt/Rendements_et_Value_At_Risk)
 
 ---
 
-## Prédiction de sortie d'entreprise
+### 05 · Prédiction de sortie d'entreprise
+
+**Classification · Analyse de données comptables**
 
 <p align="center">
   <a href="https://github.com/benjaminblt/Prediction_Sortie_Entreprise">
@@ -207,19 +228,23 @@ Ce projet mobilise des outils directement issus de ma formation en **finance qua
   </a>
 </p>
 
-> Comparer plusieurs modèles de classification pour détecter les entreprises susceptibles de sortir d’un portefeuille.
+J'ai comparé plusieurs méthodes de classification pour identifier les entreprises susceptibles de sortir d'un portefeuille à partir de leurs caractéristiques comptables.
 
-**Python · Classification · Régression logistique · k-NN · Arbre de décision**
+Sur les **1 935 observations** retenues, seules 135 correspondent à des entreprises sortantes.
 
-Préparation et nettoyage de données comptables, construction de plusieurs modèles de classification et comparaison des performances à l’aide de l’AUC.
+Le modèle k-NN obtient la meilleure AUC, à **0,7325**. Le déséquilibre des classes reste toutefois une difficulté importante pour détecter les entreprises concernées.
 
-Le projet porte autant sur la qualité de préparation des données que sur le choix et l’évaluation du modèle.
+Ce projet m'a notamment appris à examiner les erreurs d'un modèle au-delà de son indicateur global de performance.
 
-**[Explorer le projet](https://github.com/benjaminblt/Prediction_Sortie_Entreprise)**
+**Python · Régression logistique · k-NN · Arbre de décision**
+
+[Explorer le projet →](https://github.com/benjaminblt/Prediction_Sortie_Entreprise)
 
 ---
 
-## Optimisation des échanges de reins
+### 06 · Optimisation des échanges de reins
+
+**Recherche opérationnelle · Théorie des graphes**
 
 <p align="center">
   <a href="https://github.com/benjaminblt/Probleme_Echange_De_Reins">
@@ -227,113 +252,180 @@ Le projet porte autant sur la qualité de préparation des données que sur le c
   </a>
 </p>
 
-> Modéliser un problème réel d’allocation sous forme de problème d’optimisation combinatoire.
+Lorsqu'un donneur et un patient sont incompatibles, des échanges entre plusieurs couples peuvent rendre possibles des greffes qui ne l'étaient pas initialement.
 
-**Python · Optimisation combinatoire · PLNE · DFS · Théorie des graphes**
+J'ai représenté ces compatibilités sous forme de graphe orienté, identifié les cycles d'échanges possibles puis recherché les combinaisons optimales sous contraintes.
 
-Modélisation du **Kidney Exchange Problem**, représentation des compatibilités sous forme de graphe, génération de cycles par parcours DFS puis sélection optimale par programmation linéaire en nombres entiers.
+L'objectif est de maximiser le nombre ou le bénéfice total des greffes, sans faire intervenir deux fois un même couple.
 
-Ce projet illustre l’utilisation de méthodes mathématiques et algorithmiques pour résoudre un problème concret sous contraintes.
+**Python · PuLP · CBC · DFS · PLNE · Optimisation combinatoire**
 
-**[Explorer le projet](https://github.com/benjaminblt/Probleme_Echange_De_Reins)**
-
----
-
-# Expérience
-
-## Data Analyst - Orange Pro PME
-
-Travail sur un périmètre de plus de **17 000 entreprises** afin d’identifier, fiabiliser et restituer des informations utiles aux équipes commerciales.
-
-Principales réalisations :
-
-- collecte et croisement de données provenant de plusieurs sources
-- automatisation de traitements avec Python
-- nettoyage et contrôle qualité
-- analyse de données économiques et d’entreprises
-- identification de **129 clients à risque**
-- anticipation de certaines situations jusqu’à **2 mois**
-- création de **10 cartographies interactives**
-- production d’analyses destinées aux équipes métier
-- utilisation de Python, R, Excel, QlikView et SharePoint
-
-Cette expérience m’a appris à relier une problématique Data à un besoin opérationnel concret, avec une attention particulière portée à la **fiabilité des données** et à la **lisibilité des résultats**.
+[Explorer le projet →](https://github.com/benjaminblt/Probleme_Echange_De_Reins)
 
 ---
 
-# Formation
+### 07 · Modélisation actuarielle du coût des sinistres
 
-## Master Ingénierie des Risques Économiques et Financiers
+**Assurance · Modèle collectif de risque**
 
-**Parcours Finance Quantitative & Actuariat**  
-Université de Bordeaux
+Comment estimer le coût total des sinistres auxquels un assureur devra faire face au cours d'une année ?
 
-Formation centrée notamment sur :
+J'ai étudié la distribution de cette charge en modélisant séparément la fréquence des sinistres et leur montant, puis en comparant trois approches.
 
-- finance quantitative
-- économétrie
-- gestion des risques
-- séries temporelles
-- statistiques
-- programmation
-- modélisation
+- Simulation de Monte-Carlo.
+- Algorithme récursif de Panjer.
+- Convolution théorique.
 
-## Licence Ingénierie Mathématique - Mention Bien
+La proximité des distributions, des espérances et des quantiles obtenus permet de vérifier la cohérence des différentes méthodes.
 
-Université de Bordeaux
+**R · Actuariat · Probabilités · Simulation · Value at Risk**
 
-Formation en mathématiques appliquées, statistiques, informatique et modélisation.
+[Explorer le projet →](https://github.com/benjaminblt/Modelisation_Actuarielle_Cout_Sinistres)
 
 ---
 
-# Transmission & pédagogie
+### 08 · Prévision de la production pétrolière en Thaïlande
 
-En parallèle de mon parcours universitaire, j’ai également exercé comme **professeur particulier de mathématiques**.
+**Économétrie · Séries temporelles**
 
-Cette expérience m’a appris à adapter mon discours, expliquer simplement des notions complexes et identifier rapidement les points de blocage.
+Étude de l'évolution de la production pétrolière thaïlandaise entre 1971 et 2021, analyse de la stationnarité, identification des ruptures structurelles et comparaison de **18 modèles ARIMA**.
 
-Cette dimension pédagogique occupe aujourd’hui une place importante dans ma manière de travailler avec la donnée : une analyse n’a réellement de valeur que si elle peut être **comprise et utilisée**.
+L'une des observations les plus intéressantes de cette étude concerne l'influence d'une nouvelle donnée sur la sélection du modèle et les prévisions obtenues.
 
----
+**R · ARIMA · Stationnarité · Prévisions · BIC**
 
-# International
-
-Après mes études, j’ai consacré une année à une expérience internationale, notamment en **Australie puis en Asie**.
-
-Travail, bénévolat, déplacements et immersion dans des environnements multiculturels ont renforcé mon autonomie, mon adaptabilité et mon aisance dans des contextes nouveaux.
-
-**TOEIC : 830/990**, obtenu avant cette immersion internationale.
+[Explorer le projet →](https://github.com/benjaminblt/Prevision_Production_Petrole)
 
 ---
 
-# Objectif professionnel
+### 09 · Analyse financière et valorisation de Bonduelle
 
-Je souhaite poursuivre mon parcours dans la **Data Analysis** et la **Business Intelligence**, avec un intérêt particulier pour les environnements où la donnée intervient directement dans la prise de décision.
+**Finance d'entreprise · Diagnostic financier**
 
-Je souhaite notamment travailler sur des problématiques liées à :
+À partir des comptes du groupe Bonduelle sur la période 2021-2023, j'ai étudié sa rentabilité, sa solvabilité, sa trésorerie et son cycle d'exploitation.
 
-- l’analyse et la valorisation des données
-- la Business Intelligence
-- l’automatisation des traitements
-- la qualité et la fiabilisation des données
-- le reporting et le pilotage de la performance
-- la modélisation
-- l’aide à la décision
-- la finance, la banque, l’assurance et la gestion des risques
+Deux méthodes de valorisation, Gordon-Shapiro et Feltham-Ohlson, complètent cette analyse et permettent d'examiner la sensibilité des estimations aux hypothèses retenues.
+
+**Excel · Analyse financière · Ratios · Trésorerie · Valorisation**
+
+[Explorer le projet →](https://github.com/benjaminblt/Analyse_Financiere_Valorisation_Bonduelle)
 
 ---
 
-# Contact
+### 10 · Stratégies quantitatives d'investissement
 
-<div align="center">
+**Gestion de portefeuille · Euro Stoxx 50**
 
-### Benjamin Baillet
+Sur un univers de **44 actions**, j'ai développé et comparé deux stratégies d'investissement.
 
-**Data Analyst | Business Intelligence | Finance Quantitative**
+- Une stratégie de suivi de tendance.
+- Une stratégie d'optimisation moyenne-variance de Markowitz.
 
-Bordeaux, France
+Leurs performances historiques sont confrontées à celles de l'indice de référence sur la période 2019-2023.
 
-[LinkedIn](https://www.linkedin.com/in/benjamin-baillet/)  
-[benjaminbaillet@icloud.com](mailto:benjaminbaillet@icloud.com)
+**Python · Pandas · Markowitz · Backtesting · Gestion de portefeuille**
 
-</div>
+[Explorer le projet →](https://github.com/benjaminblt/Strategies_Quantitatives_Investissements)
+
+---
+
+## Expérience
+
+### Orange Pro PME
+
+**Data Analyst · Bordeaux · 2025 · 6 mois**
+
+J'ai mené en autonomie un projet de veille économique destiné à améliorer la détection des entreprises clientes en difficulté et à faciliter le travail des équipes commerciales.
+
+| Réalisation | Résultat |
+|:---|:---|
+| Collecte automatisée des annonces du BODACC | **17 000+ annonces** |
+| Rapprochement avec les bases internes | **129 clients en liquidation identifiés** |
+| Anticipation de certaines situations | **Jusqu'à 2 mois** |
+| Visualisation et analyse territoriale | **10 cartographies interactives** |
+
+Mes missions comprenaient également l'automatisation de traitements récurrents sous Excel, le nettoyage des données, la documentation des procédures et la présentation des résultats aux interlocuteurs métier.
+
+**Python · R · Excel · QlikView · SharePoint**
+
+### Professeur particulier de mathématiques
+
+**Près de cinq ans · En parallèle de mes études**
+
+Accompagner des élèves aux profils très différents m'a appris à écouter, à identifier leurs difficultés et à trouver plusieurs façons d'expliquer une même notion.
+
+J'ai conservé cette approche dans mon travail avec la donnée. Lorsque je présente un résultat statistique ou un tableau de bord, je cherche d'abord à comprendre ce dont mon interlocuteur a besoin pour pouvoir se l'approprier.
+
+---
+
+## Formation
+
+### Université de Bordeaux
+
+**Master Ingénierie des Risques Économiques et Financiers (IREF)**  
+Parcours Finance Quantitative & Actuariat
+
+Finance quantitative, actuariat, tarification, gestion des risques, Solvabilité II, économétrie, séries temporelles, statistiques, programmation et modélisation.
+
+**Licence Ingénierie Mathématique · Mention Bien**
+
+Mathématiques appliquées, probabilités, statistiques, informatique, optimisation et modélisation.
+
+### Lycée Montaigne · Bordeaux
+
+**Classe préparatoire aux grandes écoles · MPSI**
+
+Une année de formation en mathématiques, physique et sciences de l'ingénieur.
+
+---
+
+## Certifications & langues
+
+| Certification | Niveau |
+|:---|:---|
+| **AMF** | Certification de l'Autorité des marchés financiers |
+| **TOEIC** | 830/990 · B2 |
+| **Français** | Langue maternelle |
+
+---
+
+## Une année à l'international
+
+Après mon master, j'ai consacré une année à une expérience internationale en Océanie et en Asie.
+
+J'ai notamment travaillé **88 jours en ferme en Australie**, avant de poursuivre mon voyage à travers la Nouvelle-Zélande, le Japon, les Philippines, l'Indonésie, le Vietnam et la Thaïlande.
+
+Entre travail, bénévolat et découvertes culturelles, cette année m'a amené à évoluer dans des environnements très différents, à communiquer quotidiennement en anglais et à prendre des initiatives dans des situations nouvelles.
+
+Mon score de **830/990 au TOEIC** a été obtenu avant cette immersion internationale.
+
+---
+
+## Contact
+
+Je recherche actuellement une opportunité en **CDI ou CDD à Bordeaux** dans les domaines de la Data Analysis, de la Business Intelligence, du Data Engineering, de la finance quantitative ou de l'actuariat.
+
+Je suis particulièrement intéressé par les missions associant analyse de données, automatisation, modélisation et gestion des risques, notamment dans les secteurs bancaire et assurantiel.
+
+Je serai ravi d'échanger autour de mes projets, de vos problématiques ou d'une opportunité professionnelle.
+
+<p align="center">
+  <br>
+  <strong>Benjamin Baillet</strong>
+  <br>
+  Bordeaux, France
+  <br><br>
+  <a href="https://benjaminblt.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-193D31?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
+  </a>
+  <a href="https://www.linkedin.com/in/benjamin-baillet/">
+    <img src="https://img.shields.io/badge/LinkedIn-426B55?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:benjaminbaillet@icloud.com">
+    <img src="https://img.shields.io/badge/Me_contacter-8B7956?style=for-the-badge&logo=icloud&logoColor=white" alt="Contact">
+  </a>
+</p>
+
+<p align="center">
+  <em>Comprendre, modéliser et éclairer la décision.</em>
+</p>
